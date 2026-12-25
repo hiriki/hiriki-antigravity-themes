@@ -1,0 +1,7 @@
+{
+  "name": "pixel-skyline-theme",
+  "displayName": "Pixel Skyline",
+  "version": "1.0.0",
+  "description": "Paired 16-bit pixel-art city skyline light and dark UI themes (Daylight & Starlight) with CSS-animated snowy day and neon night SVG wallpapers, crisp syntax highlighting, and WCAG AA contrast.",
+  "logo": "assets/logo.svg"
+}
