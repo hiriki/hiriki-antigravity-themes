@@ -12,7 +12,7 @@ A curated collection of custom UI theme plugins for **Antigravity**.
 
 | Directory | Theme | Modes | Highlights |
 | :--- | :--- | :---: | :--- |
-| [`pixel-skyline-theme/`](./pixel-skyline-theme) | **Pixel Skyline** (*Daylight* & *Starlight*) | Light + Dark | 16-bit snowy city skyline, crystalline icy night with `ANTIGRAVITY` neon billboard, 9-stream varied-trajectory parallax snow, 18-token Prism syntax highlighting, WCAG AA contrast |
+| [`pixel-skyline-theme/`](./pixel-skyline-theme) | **Pixel Skyline** (*Daylight* & *Starlight*) | Light + Dark | 16-bit snowy city skyline, crystalline icy night with `ANTIGRAVITY` neon billboard, 9-stream varied-trajectory parallax snow, composer windowsill pine/snow-bird/snowman companions, 18-token Prism syntax highlighting, WCAG AA contrast |
 
 ## Installation
 

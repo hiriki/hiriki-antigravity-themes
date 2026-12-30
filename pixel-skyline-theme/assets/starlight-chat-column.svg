@@ -1,4 +1,103 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <style>
+    /* Calm grounded breathing while snow mounds stay seated on composer */
+    @keyframes snowmanBreath {
+      0%, 100% { transform: translateY(0px); }
+      50%      { transform: translateY(-1px); }
+    }
+    @keyframes birdBreath {
+      0%, 100% { transform: translateY(0px); }
+      50%      { transform: translateY(-0.8px); }
+    }
+    /* Breeze-synced 3-step scarf flutter */
+    @keyframes scarfFlutter {
+      0%, 100% { transform: translate(0px, 0px); }
+      33%      { transform: translate(1.5px, -0.5px); }
+      66%      { transform: translate(2px, 0.5px); }
+    }
+    /* Natural snowman blink (7.3s cycle) */
+    @keyframes eyesOpen {
+      0%, 41%, 45%, 85%, 88%, 90.5%, 93.5%, 100% { opacity: 1; }
+      42%, 44%, 86%, 87.5%, 91%, 93%             { opacity: 0; }
+    }
+    @keyframes eyesClosed {
+      0%, 41%, 45%, 85%, 88%, 90.5%, 93.5%, 100% { opacity: 0; }
+      42%, 44%, 86%, 87.5%, 91%, 93%             { opacity: 1; }
+    }
+    /* Staggered snow-bird blink (8.9s cycle) */
+    @keyframes birdEyesOpen {
+      0%, 58%, 62%, 100% { opacity: 1; }
+      59%, 61%           { opacity: 0; }
+    }
+    @keyframes birdEyesClosed {
+      0%, 58%, 62%, 100% { opacity: 0; }
+      59%, 61%           { opacity: 1; }
+    }
+    /* Winter breath mist puff (11.7s cycle) */
+    @keyframes breathPuffA {
+      0%, 71%  { opacity: 0; transform: translate(0px, 0px); }
+      75%      { opacity: 0.78; transform: translate(1px, -1px); }
+      84%      { opacity: 0.56; transform: translate(5px, -5px); }
+      93%      { opacity: 0.22; transform: translate(9px, -9px); }
+      98%, 100%{ opacity: 0; transform: translate(11px, -11px); }
+    }
+    @keyframes breathPuffB {
+      0%, 74%  { opacity: 0; transform: translate(0px, 0px); }
+      79%      { opacity: 0.62; transform: translate(2px, -2px); }
+      88%      { opacity: 0.42; transform: translate(6px, -6px); }
+      96%, 100%{ opacity: 0; transform: translate(10px, -10px); }
+    }
+    /* Warm lantern and fairy light soft breathing (Starlight) */
+    @keyframes warmGlow {
+      0%, 100% { opacity: 0.76; }
+      50%      { opacity: 1; }
+    }
+    @keyframes fairyPulseA {
+      0%, 100% { opacity: 0.55; }
+      50%      { opacity: 1; }
+    }
+    @keyframes fairyPulseB {
+      0%, 100% { opacity: 1; }
+      50%      { opacity: 0.50; }
+    }
+    /* Subtle ambient frost sparkles */
+    @keyframes frostGlintA {
+      0%, 100% { opacity: 0.25; }
+      50%      { opacity: 0.95; }
+    }
+    @keyframes frostGlintB {
+      0%, 100% { opacity: 0.85; }
+      50%      { opacity: 0.20; }
+    }
+
+    .anchor           { overflow: visible; }
+    .snowman-body     { animation: snowmanBreath 5.2s ease-in-out infinite; }
+    .bird-body        { animation: birdBreath 4.1s ease-in-out -1.4s infinite; }
+    .scarf-tail       { animation: scarfFlutter 3.1s steps(1, end) infinite; }
+    .eyes-open        { animation: eyesOpen 7.3s linear -2.1s infinite; }
+    .eyes-closed      { animation: eyesClosed 7.3s linear -2.1s infinite; }
+    .bird-eyes-open   { animation: birdEyesOpen 8.9s linear -3.4s infinite; }
+    .bird-eyes-closed { animation: birdEyesClosed 8.9s linear -3.4s infinite; }
+    .puff-a           { animation: breathPuffA 11.7s ease-out -6.8s infinite; }
+    .puff-b           { animation: breathPuffB 11.7s ease-out -6.8s infinite; }
+    .lantern-aura     { animation: warmGlow 4.6s ease-in-out infinite; }
+    .lantern-core     { animation: warmGlow 4.6s ease-in-out infinite; }
+    .fairy-a          { animation: fairyPulseA 4.4s ease-in-out infinite; }
+    .fairy-b          { animation: fairyPulseB 5.3s ease-in-out infinite; }
+    .glint-a          { animation: frostGlintA 3.7s ease-in-out infinite; }
+    .glint-b          { animation: frostGlintB 4.3s ease-in-out infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .snowman-body, .bird-body, .scarf-tail,
+      .eyes-open, .eyes-closed, .bird-eyes-open, .bird-eyes-closed,
+      .puff-a, .puff-b, .lantern-aura, .lantern-core,
+      .fairy-a, .fairy-b, .glint-a, .glint-b {
+        animation: none !important;
+      }
+      .eyes-open, .bird-eyes-open { opacity: 1 !important; }
+      .eyes-closed, .bird-eyes-closed, .puff-a, .puff-b { opacity: 0 !important; }
+    }
+  </style>
   <defs>
     <linearGradient id="colScrim" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0B1526" stop-opacity="0"/>
@@ -7,5 +106,143 @@
       <stop offset="100%" stop-color="#0B1526" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect x="0" y="0" width="100" height="100" fill="url(#colScrim)"/>
+  <rect x="0" y="0" width="100%" height="100%" fill="url(#colScrim)"/>
+
+  <!-- LEFT COMPOSER CORNER: snow-capped mini pine + chubby snow-bird + thin snowdrift ledge -->
+  <svg class="anchor" x="0" y="100%" width="1" height="1" overflow="visible">
+    <g transform="translate(56, -150)" shape-rendering="crispEdges">
+      <!-- Subtle ambient frost glints -->
+      <g class="glint-b">
+        <rect x="4" y="14" width="2" height="2" fill="#E6FAFF"/>
+        <rect x="34" y="20" width="2" height="2" fill="#56D4FF"/>
+      </g>
+
+      <!-- Snow-capped mini pine tree -->
+      <g>
+        <path fill="#F5FCFF" d="M18,10h2v2h-2zM20,10h2v2h-2zM16,12h2v2h-2zM18,12h2v2h-2zM20,12h2v2h-2zM22,12h2v2h-2zM12,18h2v2h-2zM14,18h2v2h-2zM16,18h2v2h-2zM18,18h2v2h-2zM20,18h2v2h-2zM22,18h2v2h-2zM24,18h2v2h-2zM26,18h2v2h-2zM12,20h2v2h-2zM26,20h2v2h-2zM8,26h2v2h-2zM10,26h2v2h-2zM12,26h2v2h-2zM14,26h2v2h-2zM16,26h2v2h-2zM18,26h2v2h-2zM20,26h2v2h-2zM22,26h2v2h-2zM24,26h2v2h-2zM26,26h2v2h-2zM28,26h2v2h-2zM30,26h2v2h-2zM8,28h2v2h-2zM30,28h2v2h-2zM4,34h2v2h-2zM6,34h2v2h-2zM8,34h2v2h-2zM10,34h2v2h-2zM12,34h2v2h-2zM14,34h2v2h-2zM16,34h2v2h-2zM18,34h2v2h-2zM20,34h2v2h-2zM22,34h2v2h-2zM24,34h2v2h-2zM26,34h2v2h-2zM28,34h2v2h-2zM30,34h2v2h-2zM32,34h2v2h-2zM34,34h2v2h-2zM4,36h2v2h-2zM34,36h2v2h-2z"/>
+          <path fill="#164A57" d="M16,14h2v2h-2zM22,14h2v2h-2zM14,16h2v2h-2zM16,16h2v2h-2zM22,16h2v2h-2zM24,16h2v2h-2zM14,20h2v2h-2zM24,20h2v2h-2zM10,22h2v2h-2zM12,22h2v2h-2zM18,22h2v2h-2zM20,22h2v2h-2zM26,22h2v2h-2zM28,22h2v2h-2zM10,24h2v2h-2zM16,24h2v2h-2zM18,24h2v2h-2zM20,24h2v2h-2zM22,24h2v2h-2zM28,24h2v2h-2zM10,28h2v2h-2zM12,28h2v2h-2zM18,28h2v2h-2zM20,28h2v2h-2zM26,28h2v2h-2zM28,28h2v2h-2zM6,30h2v2h-2zM8,30h2v2h-2zM10,30h2v2h-2zM16,30h2v2h-2zM18,30h2v2h-2zM20,30h2v2h-2zM22,30h2v2h-2zM28,30h2v2h-2zM30,30h2v2h-2zM32,30h2v2h-2zM6,32h2v2h-2zM8,32h2v2h-2zM14,32h2v2h-2zM16,32h2v2h-2zM18,32h2v2h-2zM20,32h2v2h-2zM22,32h2v2h-2zM24,32h2v2h-2zM30,32h2v2h-2zM32,32h2v2h-2zM6,36h2v2h-2zM8,36h2v2h-2zM14,36h2v2h-2zM16,36h2v2h-2zM18,36h2v2h-2zM20,36h2v2h-2zM22,36h2v2h-2zM24,36h2v2h-2zM30,36h2v2h-2zM32,36h2v2h-2zM4,38h2v2h-2zM6,38h2v2h-2zM8,38h2v2h-2zM14,38h2v2h-2zM16,38h2v2h-2zM18,38h2v2h-2zM20,38h2v2h-2zM22,38h2v2h-2zM24,38h2v2h-2zM30,38h2v2h-2zM32,38h2v2h-2zM34,38h2v2h-2zM10,40h2v2h-2zM12,40h2v2h-2zM14,40h2v2h-2zM16,40h2v2h-2zM18,40h2v2h-2zM20,40h2v2h-2zM22,40h2v2h-2zM24,40h2v2h-2zM26,40h2v2h-2zM28,40h2v2h-2z"/>
+          <path fill="#246F7D" d="M18,14h2v2h-2zM20,14h2v2h-2zM18,16h2v2h-2zM20,16h2v2h-2zM16,20h2v2h-2zM18,20h2v2h-2zM20,20h2v2h-2zM22,20h2v2h-2zM14,22h2v2h-2zM16,22h2v2h-2zM22,22h2v2h-2zM24,22h2v2h-2zM12,24h2v2h-2zM14,24h2v2h-2zM24,24h2v2h-2zM26,24h2v2h-2zM14,28h2v2h-2zM16,28h2v2h-2zM22,28h2v2h-2zM24,28h2v2h-2zM12,30h2v2h-2zM14,30h2v2h-2zM24,30h2v2h-2zM26,30h2v2h-2zM10,32h2v2h-2zM12,32h2v2h-2zM26,32h2v2h-2zM28,32h2v2h-2zM10,36h2v2h-2zM12,36h2v2h-2zM26,36h2v2h-2zM28,36h2v2h-2zM10,38h2v2h-2zM12,38h2v2h-2zM26,38h2v2h-2zM28,38h2v2h-2z"/>
+          <path fill="#0E313D" d="M6,40h2v2h-2zM8,40h2v2h-2zM30,40h2v2h-2zM32,40h2v2h-2z"/>
+          <path fill="#8B5A3C" d="M18,42h2v2h-2zM20,42h2v2h-2zM18,44h2v2h-2zM20,44h2v2h-2z"/>
+      </g>
+      <!-- Softly glowing fairy lights on the snow-capped pine (Starlight) -->
+      <g class="fairy-a">
+        <path fill="#FFF4C2" d="M18,16h2v2h-2zM14,32h2v2h-2z"/>
+          <path fill="#7CE8FF" d="M26,24h2v2h-2z"/>
+          <path fill="#FF9EBB" d="M28,38h2v2h-2z"/>
+      </g>
+      <g class="fairy-b">
+        <path fill="#7CE8FF" d="M14,22h2v2h-2zM10,38h2v2h-2z"/>
+          <path fill="#FFF4C2" d="M22,30h2v2h-2z"/>
+      </g>
+
+      <!-- Chubby pixel Shima-Enaga snow-bird -->
+      <g class="bird-body">
+        <g>
+          <path fill="#4979B3" d="M44,32h2v2h-2zM46,32h2v2h-2zM48,32h2v2h-2zM50,32h2v2h-2zM52,32h2v2h-2zM54,32h2v2h-2zM42,34h2v2h-2zM56,34h2v2h-2zM42,36h2v2h-2zM56,36h2v2h-2zM40,38h2v2h-2zM40,40h2v2h-2zM58,40h2v2h-2zM42,42h2v2h-2zM56,42h2v2h-2zM58,42h2v2h-2zM44,44h2v2h-2zM46,44h2v2h-2zM48,44h2v2h-2zM50,44h2v2h-2zM52,44h2v2h-2zM54,44h2v2h-2z"/>
+          <path fill="#F5FCFF" d="M44,34h2v2h-2zM46,34h2v2h-2zM48,34h2v2h-2zM50,34h2v2h-2zM52,34h2v2h-2zM54,34h2v2h-2zM44,36h2v2h-2zM46,36h2v2h-2zM52,36h2v2h-2zM54,36h2v2h-2zM44,38h2v2h-2zM46,38h2v2h-2zM48,38h2v2h-2zM50,38h2v2h-2zM52,38h2v2h-2zM54,38h2v2h-2zM44,40h2v2h-2zM46,40h2v2h-2zM48,40h2v2h-2zM50,40h2v2h-2zM52,40h2v2h-2zM52,42h2v2h-2zM54,42h2v2h-2z"/>
+          <path fill="#FDBA74" d="M40,36h2v2h-2z"/>
+          <path fill="#F9A8D4" d="M48,36h2v2h-2zM50,36h2v2h-2z"/>
+          <path fill="#5073A6" d="M58,36h2v2h-2zM56,38h2v2h-2zM58,38h2v2h-2zM54,40h2v2h-2zM56,40h2v2h-2z"/>
+          <path fill="#93C5FD" d="M42,38h2v2h-2zM42,40h2v2h-2zM44,42h2v2h-2zM46,42h2v2h-2z"/>
+          <path fill="#DFF3FF" d="M48,42h2v2h-2zM50,42h2v2h-2z"/>
+        </g>
+        <g class="bird-eyes-open">
+          <path fill="#091324" d="M44,34h2v2h-2zM50,34h2v2h-2z"/>
+        </g>
+        <g class="bird-eyes-closed">
+          <rect x="44" y="35" width="2" height="1" fill="#1E3A63"/>
+          <rect x="50" y="35" width="2" height="1" fill="#1E3A63"/>
+        </g>
+      </g>
+
+      <!-- Thin organic snowdrift ledge seated flush on composer top-left edge -->
+      <g>
+        <path fill="#CBEBFF" d="M8,44h2v2h-2zM10,44h2v2h-2zM26,44h2v2h-2zM28,44h2v2h-2zM30,44h2v2h-2zM44,44h2v2h-2zM46,44h2v2h-2zM48,44h2v2h-2zM50,44h2v2h-2zM4,46h2v2h-2zM6,46h2v2h-2zM36,46h2v2h-2zM38,46h2v2h-2zM40,46h2v2h-2zM54,46h2v2h-2zM56,46h2v2h-2zM8,48h2v2h-2zM10,48h2v2h-2zM12,48h2v2h-2zM14,48h2v2h-2zM16,48h2v2h-2zM18,48h2v2h-2zM20,48h2v2h-2zM22,48h2v2h-2zM24,48h2v2h-2zM26,48h2v2h-2zM28,48h2v2h-2zM30,48h2v2h-2zM32,48h2v2h-2zM34,48h2v2h-2zM36,48h2v2h-2zM38,48h2v2h-2zM40,48h2v2h-2zM42,48h2v2h-2zM44,48h2v2h-2zM46,48h2v2h-2zM48,48h2v2h-2zM50,48h2v2h-2zM52,48h2v2h-2zM54,48h2v2h-2zM56,48h2v2h-2zM58,48h2v2h-2z"/>
+          <path fill="#F5FCFF" d="M8,46h2v2h-2zM10,46h2v2h-2zM12,46h2v2h-2zM14,46h2v2h-2zM16,46h2v2h-2zM18,46h2v2h-2zM20,46h2v2h-2zM22,46h2v2h-2zM24,46h2v2h-2zM26,46h2v2h-2zM28,46h2v2h-2zM30,46h2v2h-2zM32,46h2v2h-2zM34,46h2v2h-2zM42,46h2v2h-2zM44,46h2v2h-2zM46,46h2v2h-2zM48,46h2v2h-2zM50,46h2v2h-2zM52,46h2v2h-2zM58,46h2v2h-2z"/>
+          <path fill="#5B8DC4" d="M2,48h2v2h-2zM4,48h2v2h-2zM6,48h2v2h-2zM60,48h2v2h-2zM62,48h2v2h-2zM64,48h2v2h-2z"/>
+      </g>
+    </g>
+  </svg>
+
+  <!-- RIGHT COMPOSER CORNER: calm pixel snowman (+ warm lantern in Starlight) + snowdrift ledge -->
+  <svg class="anchor" x="100%" y="100%" width="1" height="1" overflow="visible">
+    <g transform="translate(-112, -150)" shape-rendering="crispEdges">
+      <!-- Tiny sparkling frost pixels -->
+      <g class="glint-a">
+        <rect x="18" y="10" width="2" height="2" fill="#E6FAFF"/>
+        <rect x="56" y="16" width="2" height="2" fill="#56D4FF"/>
+      </g>
+      <g class="glint-b">
+        <rect x="54" y="6" width="2" height="2" fill="#E6FAFF"/>
+        <rect x="14" y="24" width="2" height="2" fill="#56D4FF"/>
+      </g>
+
+      <!-- Calm breathing snowman (above stationary snowdrift ledge) -->
+      <g class="snowman-body">
+        <!-- Twig arms -->
+        <g>
+          <path fill="#C28B67" d="M20,26h2v2h-2zM54,26h2v2h-2zM22,30h2v2h-2zM52,30h2v2h-2zM24,32h2v2h-2zM50,32h2v2h-2z"/>
+          <path fill="#8B5A3C" d="M18,28h2v2h-2zM22,28h2v2h-2zM52,28h2v2h-2zM56,28h2v2h-2zM24,30h2v2h-2zM50,30h2v2h-2zM26,32h2v2h-2zM48,32h2v2h-2zM26,34h2v2h-2zM48,34h2v2h-2z"/>
+        </g>
+        <!-- Warm glowing mini lantern hanging from snowman's left twig hand (Starlight) -->
+        <g class="lantern-aura">
+          <path fill="#FFB84D" fill-opacity="0.10" d="M15,28h8v2h-8zM13,30h12v2h-12zM11,32h16v8h-16zM13,40h12v2h-12zM15,42h8v2h-8z"/>
+          <path fill="#FFD66B" fill-opacity="0.18" d="M15,30h8v2h-8zM13,32h12v8h-12zM15,40h8v2h-8z"/>
+        </g>
+        <g>
+          <path fill="#243B61" d="M18,30h2v2h-2zM16,32h2v2h-2zM18,32h2v2h-2zM20,32h2v2h-2zM16,34h2v2h-2zM20,34h2v2h-2zM16,36h2v2h-2zM20,36h2v2h-2zM16,38h2v2h-2zM18,38h2v2h-2zM20,38h2v2h-2z"/>
+        </g>
+        <g class="lantern-core">
+          <path fill="#FFF4C2" d="M18,34h2v2h-2z"/>
+          <path fill="#FFB84D" d="M18,36h2v2h-2z"/>
+        </g>
+        <!-- Top hat, head, carrot nose, scarf wrap and torso -->
+        <g>
+          <path fill="#F5FCFF" d="M32,4h2v2h-2zM34,4h2v2h-2zM36,4h2v2h-2zM38,4h2v2h-2zM40,4h2v2h-2zM42,14h2v2h-2zM36,16h2v2h-2zM38,16h2v2h-2zM40,16h2v2h-2zM42,16h2v2h-2zM44,16h2v2h-2zM34,18h2v2h-2zM36,18h2v2h-2zM38,18h2v2h-2zM40,18h2v2h-2zM42,18h2v2h-2zM44,18h2v2h-2zM36,20h2v2h-2zM44,20h2v2h-2zM38,22h2v2h-2zM40,22h2v2h-2zM42,22h2v2h-2zM44,22h2v2h-2zM42,24h2v2h-2zM36,30h2v2h-2zM38,30h2v2h-2zM40,30h2v2h-2zM42,30h2v2h-2zM44,30h2v2h-2zM34,32h2v2h-2zM36,32h2v2h-2zM38,32h2v2h-2zM40,32h2v2h-2zM42,32h2v2h-2zM44,32h2v2h-2zM46,32h2v2h-2zM34,34h2v2h-2zM36,34h2v2h-2zM40,34h2v2h-2zM42,34h2v2h-2zM44,34h2v2h-2zM46,34h2v2h-2zM34,36h2v2h-2zM36,36h2v2h-2zM38,36h2v2h-2zM40,36h2v2h-2zM42,36h2v2h-2zM44,36h2v2h-2zM46,36h2v2h-2zM36,38h2v2h-2zM38,38h2v2h-2zM40,38h2v2h-2zM42,38h2v2h-2zM44,38h2v2h-2zM46,38h2v2h-2zM36,40h2v2h-2zM40,40h2v2h-2zM42,40h2v2h-2zM44,40h2v2h-2zM46,40h2v2h-2zM44,42h2v2h-2z"/>
+          <path fill="#4E7AB8" d="M32,6h2v2h-2zM32,8h2v2h-2zM28,12h2v2h-2z"/>
+          <path fill="#1B335C" d="M34,6h2v2h-2zM36,6h2v2h-2zM38,6h2v2h-2zM40,6h2v2h-2zM42,6h2v2h-2zM34,8h2v2h-2zM36,8h2v2h-2zM38,8h2v2h-2zM40,8h2v2h-2zM42,8h2v2h-2zM30,12h2v2h-2zM32,12h2v2h-2zM34,12h2v2h-2zM36,12h2v2h-2zM38,12h2v2h-2zM40,12h2v2h-2zM42,12h2v2h-2zM44,12h2v2h-2zM46,12h2v2h-2z"/>
+          <path fill="#56D4FF" d="M32,10h2v2h-2zM34,10h2v2h-2zM36,10h2v2h-2zM38,10h2v2h-2zM40,10h2v2h-2zM42,10h2v2h-2z"/>
+          <path fill="#4979B3" d="M30,14h2v2h-2zM44,14h2v2h-2zM28,16h2v2h-2zM46,16h2v2h-2zM28,18h2v2h-2zM46,18h2v2h-2zM28,20h2v2h-2zM46,20h2v2h-2zM28,22h2v2h-2zM46,22h2v2h-2zM30,24h2v2h-2zM44,24h2v2h-2zM28,30h2v2h-2zM46,30h2v2h-2zM26,32h2v2h-2zM48,32h2v2h-2zM26,34h2v2h-2zM48,34h2v2h-2zM26,36h2v2h-2zM48,36h2v2h-2zM26,38h2v2h-2zM48,38h2v2h-2zM26,40h2v2h-2zM48,40h2v2h-2zM28,42h2v2h-2zM46,42h2v2h-2zM30,44h2v2h-2zM32,44h2v2h-2zM44,44h2v2h-2z"/>
+          <path fill="#93C5FD" d="M32,14h2v2h-2zM34,14h2v2h-2zM30,16h2v2h-2zM30,18h2v2h-2zM30,20h2v2h-2zM30,22h2v2h-2zM32,22h2v2h-2zM32,24h2v2h-2zM34,24h2v2h-2zM30,30h2v2h-2zM28,32h2v2h-2zM28,34h2v2h-2zM28,36h2v2h-2zM28,38h2v2h-2zM30,38h2v2h-2zM28,40h2v2h-2zM30,40h2v2h-2zM30,42h2v2h-2zM32,42h2v2h-2zM34,42h2v2h-2zM34,44h2v2h-2zM36,44h2v2h-2zM38,44h2v2h-2zM40,44h2v2h-2zM42,44h2v2h-2z"/>
+          <path fill="#DFF3FF" d="M36,14h2v2h-2zM38,14h2v2h-2zM40,14h2v2h-2zM32,16h2v2h-2zM34,16h2v2h-2zM32,18h2v2h-2zM32,20h2v2h-2zM34,22h2v2h-2zM36,22h2v2h-2zM36,24h2v2h-2zM38,24h2v2h-2zM40,24h2v2h-2zM32,30h2v2h-2zM34,30h2v2h-2zM30,32h2v2h-2zM32,32h2v2h-2zM30,34h2v2h-2zM32,34h2v2h-2zM30,36h2v2h-2zM32,36h2v2h-2zM32,38h2v2h-2zM34,38h2v2h-2zM32,40h2v2h-2zM34,40h2v2h-2zM36,42h2v2h-2zM38,42h2v2h-2zM40,42h2v2h-2zM42,42h2v2h-2z"/>
+          <path fill="#F9A8D4" d="M34,20h2v2h-2z"/>
+          <path fill="#F97316" d="M38,20h2v2h-2z"/>
+          <path fill="#FDBA74" d="M40,20h2v2h-2zM42,20h2v2h-2z"/>
+          <path fill="#F43F5E" d="M28,26h2v2h-2zM30,26h2v2h-2zM32,26h2v2h-2zM34,26h2v2h-2zM36,26h2v2h-2zM38,26h2v2h-2zM40,26h2v2h-2zM42,26h2v2h-2zM44,26h2v2h-2zM46,26h2v2h-2zM28,28h2v2h-2zM34,28h2v2h-2zM36,28h2v2h-2zM38,28h2v2h-2zM40,28h2v2h-2zM46,28h2v2h-2z"/>
+          <path fill="#BE123C" d="M30,28h2v2h-2zM32,28h2v2h-2zM42,28h2v2h-2zM44,28h2v2h-2z"/>
+          <path fill="#091324" d="M38,34h2v2h-2zM38,40h2v2h-2z"/>
+        </g>
+        <!-- Blinking coal eyes -->
+        <g class="eyes-open">
+          <path fill="#091324" d="M34,18h2v2h-2zM40,18h2v2h-2z"/>
+        </g>
+        <g class="eyes-closed">
+          <rect x="34" y="19" width="2" height="1" fill="#1E3A63"/>
+          <rect x="40" y="19" width="2" height="1" fill="#1E3A63"/>
+        </g>
+        <!-- Gently fluttering scarf tail -->
+        <g class="scarf-tail">
+          <path fill="#F43F5E" d="M42,30h2v2h-2zM44,32h2v2h-2zM46,34h2v2h-2z"/>
+          <path fill="#BE123C" d="M44,30h2v2h-2zM46,32h2v2h-2zM44,34h2v2h-2z"/>
+        </g>
+        <!-- Occasional warm winter breath mist puff -->
+        <g class="puff-a">
+          <rect x="46" y="21" width="2" height="2" fill="#E6FAFF"/>
+          <rect x="48" y="20" width="2" height="2" fill="#7CE8FF" fill-opacity="0.75"/>
+        </g>
+        <g class="puff-b">
+          <rect x="47" y="22" width="2" height="2" fill="#E6FAFF" fill-opacity="0.85"/>
+          <rect x="49" y="21" width="1" height="1" fill="#7CE8FF"/>
+        </g>
+      </g>
+
+      <!-- Extended snowdrift ledge seated flush on composer top-right edge -->
+      <g>
+        <path fill="#CBEBFF" d="M24,44h2v2h-2zM26,44h2v2h-2zM44,44h2v2h-2zM46,44h2v2h-2zM18,46h2v2h-2zM20,46h2v2h-2zM22,46h2v2h-2zM48,46h2v2h-2zM50,46h2v2h-2zM52,46h2v2h-2zM18,48h2v2h-2zM20,48h2v2h-2zM22,48h2v2h-2zM24,48h2v2h-2zM26,48h2v2h-2zM28,48h2v2h-2zM30,48h2v2h-2zM32,48h2v2h-2zM34,48h2v2h-2zM36,48h2v2h-2zM38,48h2v2h-2zM40,48h2v2h-2zM42,48h2v2h-2zM44,48h2v2h-2zM46,48h2v2h-2zM48,48h2v2h-2zM50,48h2v2h-2zM52,48h2v2h-2zM54,48h2v2h-2zM56,48h2v2h-2z"/>
+          <path fill="#F5FCFF" d="M24,46h2v2h-2zM26,46h2v2h-2zM28,46h2v2h-2zM30,46h2v2h-2zM32,46h2v2h-2zM34,46h2v2h-2zM36,46h2v2h-2zM38,46h2v2h-2zM40,46h2v2h-2zM42,46h2v2h-2zM44,46h2v2h-2zM46,46h2v2h-2zM54,46h2v2h-2zM56,46h2v2h-2z"/>
+          <path fill="#5B8DC4" d="M12,48h2v2h-2zM14,48h2v2h-2zM16,48h2v2h-2zM58,48h2v2h-2zM60,48h2v2h-2z"/>
+      </g>
+    </g>
+  </svg>
 </svg>

@@ -19,7 +19,7 @@ Paired 16-bit pixel-art city skyline light and dark UI themes (**Daylight** & **
 ## Presets
 
 ### Daylight (`mode: "light"`)
-- **Inspiration**: Crisp 16-bit winter morning city skyline with snow-capped roofs, warm lit windows, drifting clouds, chimney smoke, and 9-stream varied-trajectory parallax falling pixel snow.
+- **Inspiration**: Crisp 16-bit winter morning city skyline with snow-capped roofs, warm lit windows, drifting clouds, chimney smoke, 9-stream varied-trajectory parallax falling pixel snow, and a cozy composer windowsill scene (snow-capped mini pine, blinking snow-bird, and breathing/blinking snowman).
 - **Wallpapers**:
   - Home: [`assets/daylight-home.svg`](./assets/daylight-home.svg) (`rendering: "pixelated"`)
   - Chat: [`assets/daylight-chat.svg`](./assets/daylight-chat.svg) + [`assets/daylight-chat-column.svg`](./assets/daylight-chat-column.svg)
@@ -30,7 +30,7 @@ Paired 16-bit pixel-art city skyline light and dark UI themes (**Daylight** & **
   - All 18 syntax tokens (incl. comments): `>= 5.89:1`
 
 ### Starlight (`mode: "dark"`)
-- **Inspiration**: Crystalline 16-bit snowy winter night skyline with a silvery crescent moon, twinkling stars, frost-dusted rooftops, 9-stream varied-trajectory parallax falling snow, and a glowing frosted-glass **ANTIGRAVITY** neon rooftop billboard.
+- **Inspiration**: Crystalline 16-bit snowy winter night skyline with a silvery crescent moon, twinkling stars, frost-dusted rooftops, 9-stream varied-trajectory parallax falling snow, a glowing frosted-glass **ANTIGRAVITY** neon rooftop billboard, and a composer windowsill scene (fairy-lit frosted pine, blinking snow-bird, and lantern-holding snowman).
 - **Wallpapers**:
   - Home: [`assets/starlight-home.svg`](./assets/starlight-home.svg) (`rendering: "pixelated"`)
   - Chat: [`assets/starlight-chat.svg`](./assets/starlight-chat.svg) + [`assets/starlight-chat-column.svg`](./assets/starlight-chat-column.svg)
