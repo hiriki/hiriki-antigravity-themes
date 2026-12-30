@@ -1,20 +1,72 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" shape-rendering="crispEdges">
   <style>
-    @keyframes snowFallFar {
+    @keyframes sf1Move {
       0%   { transform: translate(0px, 0px); }
-      50%  { transform: translate(4px, 90px); }
-      100% { transform: translate(0px, 180px); }
+      28%  { transform: translate(9px, 49px); }
+      62%  { transform: translate(11px, 114px); }
+      100% { transform: translate(22px, 180px); }
     }
-    @keyframes snowFallMid {
+    @keyframes sf2Move {
       0%   { transform: translate(0px, 0px); }
-      50%  { transform: translate(-6px, 90px); }
-      100% { transform: translate(0px, 180px); }
+      33%  { transform: translate(-9px, 58px); }
+      68%  { transform: translate(-5px, 125px); }
+      100% { transform: translate(-16px, 180px); }
     }
-    @keyframes snowFallNear {
+    @keyframes sf3Move {
       0%   { transform: translate(0px, 0px); }
-      50%  { transform: translate(8px, 90px); }
-      100% { transform: translate(0px, 180px); }
+      40%  { transform: translate(18px, 68px); }
+      72%  { transform: translate(22px, 132px); }
+      100% { transform: translate(34px, 180px); }
     }
+    @keyframes sm1Move {
+      0%   { transform: translate(0px, 0px); }
+      25%  { transform: translate(15px, 43px); }
+      55%  { transform: translate(19px, 102px); }
+      80%  { transform: translate(36px, 144px); }
+      100% { transform: translate(42px, 180px); }
+    }
+    @keyframes sm2Move {
+      0%   { transform: translate(0px, 0px); }
+      24%  { transform: translate(-6px, 44px); }
+      54%  { transform: translate(8px, 96px); }
+      78%  { transform: translate(2px, 142px); }
+      100% { transform: translate(12px, 180px); }
+    }
+    @keyframes sm3Move {
+      0%   { transform: translate(0px, 0px); }
+      30%  { transform: translate(-4px, 52px); }
+      64%  { transform: translate(-20px, 118px); }
+      100% { transform: translate(-24px, 180px); }
+    }
+    @keyframes sn1Move {
+      0%   { transform: translate(0px, 0px); }
+      26%  { transform: translate(18px, 45px); }
+      58%  { transform: translate(30px, 106px); }
+      82%  { transform: translate(48px, 148px); }
+      100% { transform: translate(56px, 180px); }
+    }
+    @keyframes sn2Move {
+      0%   { transform: translate(0px, 0px); }
+      22%  { transform: translate(-5px, 39px); }
+      50%  { transform: translate(16px, 92px); }
+      76%  { transform: translate(12px, 138px); }
+      100% { transform: translate(24px, 180px); }
+    }
+    @keyframes sn3Move {
+      0%   { transform: translate(0px, 0px); }
+      30%  { transform: translate(-11px, 52px); }
+      65%  { transform: translate(-4px, 120px); }
+      100% { transform: translate(-18px, 180px); }
+    }
+    .sf1 { animation: sf1Move 17.99s linear -3.22s infinite; }
+    .sf2 { animation: sf2Move 23.61s linear -11.86s infinite; }
+    .sf3 { animation: sf3Move 28.18s linear -20.59s infinite; }
+    .sm1 { animation: sm1Move 11.34s linear -2.39s infinite; }
+    .sm2 { animation: sm2Move 14.25s linear -8.22s infinite; }
+    .sm3 { animation: sm3Move 16.95s linear -13.1s infinite; }
+    .sn1 { animation: sn1Move 6.97s linear -1.46s infinite; }
+    .sn2 { animation: sn2Move 9.26s linear -5.3s infinite; }
+    .sn3 { animation: sn3Move 11.75s linear -8.94s infinite; }
     @keyframes twinkleA {
       0%, 100% { opacity: 1; }
       50%      { opacity: 0.35; }
@@ -35,9 +87,6 @@
       0%, 100% { opacity: 0.72; }
       50%      { opacity: 1; }
     }
-    .snow-far       { animation: snowFallFar 19s linear infinite; }
-    .snow-mid       { animation: snowFallMid 12.5s linear infinite; }
-    .snow-near      { animation: snowFallNear 8.8s linear infinite; }
     .stars-a        { animation: twinkleA 4.4s ease-in-out infinite; }
     .stars-b        { animation: twinkleB 5.8s ease-in-out infinite; }
     .stars-c        { animation: twinkleA 7.0s ease-in-out 1.4s infinite; }
@@ -48,7 +97,7 @@
     .neon-mint      { animation: neonPulse 5.8s ease-in-out 1.8s infinite; }
     .horizon-breath { animation: horizonBreath 8.5s ease-in-out infinite; }
     @media (prefers-reduced-motion: reduce) {
-      .snow-far, .snow-mid, .snow-near,
+      .sf1, .sf2, .sf3, .sm1, .sm2, .sm3, .sn1, .sn2, .sn3,
       .stars-a, .stars-b, .stars-c,
       .beacon-a, .beacon-b,
       .neon-hero, .neon-cyan, .neon-mint,
@@ -157,9 +206,15 @@
     <path fill="#D6E8FF" fill-opacity="0.45" d="M108,63h22v1h-22zM224,65h24v1h-24z"/>
   </g>
 
-  <!-- Far parallax snow behind foreground skyline -->
-  <g class="snow-far">
-    <path fill="#B8E4FF" fill-opacity="0.55" d="M143,127h1v1h-1zM143,-53h1v1h-1zM52,28h1v1h-1zM52,-152h1v1h-1zM281,149h1v1h-1zM281,-31h1v1h-1zM123,136h1v1h-1zM123,-44h1v1h-1zM114,120h1v1h-1zM114,-60h1v1h-1zM275,136h1v1h-1zM275,-44h1v1h-1zM21,73h1v1h-1zM21,-107h1v1h-1zM90,154h1v1h-1zM90,-26h1v1h-1zM61,39h1v1h-1zM61,-141h1v1h-1zM287,96h1v1h-1zM287,-84h1v1h-1zM22,82h1v1h-1zM22,-98h1v1h-1zM221,92h1v1h-1zM221,-88h1v1h-1zM169,66h1v1h-1zM169,-114h1v1h-1zM158,29h1v1h-1zM158,-151h1v1h-1zM128,40h1v1h-1zM128,-140h1v1h-1zM276,132h1v1h-1zM276,-48h1v1h-1zM286,16h1v1h-1zM286,-164h1v1h-1zM286,164h1v1h-1zM286,-16h1v1h-1zM220,114h1v1h-1zM220,-66h1v1h-1zM117,100h1v1h-1zM117,-80h1v1h-1zM262,49h1v1h-1zM262,-131h1v1h-1zM211,48h1v1h-1zM211,-132h1v1h-1zM8,0h1v1h-1zM8,-180h1v1h-1zM30,178h1v1h-1zM30,-2h1v1h-1zM163,60h1v1h-1zM163,-120h1v1h-1zM256,106h1v1h-1zM256,-74h1v1h-1zM225,24h1v1h-1zM225,-156h1v1h-1zM15,174h1v1h-1zM15,-6h1v1h-1zM249,29h1v1h-1zM249,-151h1v1h-1zM208,36h1v1h-1zM208,-144h1v1h-1zM40,121h1v1h-1zM40,-59h1v1h-1zM132,91h1v1h-1zM132,-89h1v1h-1zM256,78h1v1h-1zM256,-102h1v1h-1zM96,88h1v1h-1zM96,-92h1v1h-1zM258,112h1v1h-1zM258,-68h1v1h-1zM141,55h1v1h-1zM141,-125h1v1h-1zM113,122h1v1h-1zM113,-58h1v1h-1zM95,100h1v1h-1zM95,-80h1v1h-1zM255,9h1v1h-1zM255,-171h1v1h-1zM123,47h1v1h-1zM123,-133h1v1h-1zM131,16h1v1h-1zM131,-164h1v1h-1zM52,33h1v1h-1zM52,-147h1v1h-1zM19,142h1v1h-1zM19,-38h1v1h-1zM1,61h1v1h-1zM1,-119h1v1h-1zM260,92h1v1h-1zM260,-88h1v1h-1zM135,136h1v1h-1zM135,-44h1v1h-1zM154,4h1v1h-1zM154,-176h1v1h-1zM201,135h1v1h-1zM201,-45h1v1h-1zM145,21h1v1h-1zM145,-159h1v1h-1zM195,36h1v1h-1zM195,-144h1v1h-1z"/>
+  <!-- Far parallax snow streams behind foreground skyline -->
+  <g class="sf1">
+    <path fill="#B8E4FF" fill-opacity="0.51" d="M105,127h1v1h-1zM83,-53h1v1h-1zM14,28h1v1h-1zM-8,-152h1v1h-1zM243,149h1v1h-1zM221,-31h1v1h-1zM85,136h1v1h-1zM63,-44h1v1h-1zM76,120h1v1h-1zM54,-60h1v1h-1zM237,136h1v1h-1zM215,-44h1v1h-1zM-17,73h1v1h-1zM-39,-107h1v1h-1zM52,154h1v1h-1zM30,-26h1v1h-1zM23,39h1v1h-1zM1,-141h1v1h-1zM249,96h1v1h-1zM227,-84h1v1h-1zM-16,82h1v1h-1zM-38,-98h1v1h-1zM183,92h1v1h-1zM161,-88h1v1h-1zM131,66h1v1h-1zM109,-114h1v1h-1zM120,29h1v1h-1zM98,-151h1v1h-1zM316,64h1v1h-1zM294,-116h1v1h-1zM42,138h1v1h-1zM20,-42h1v1h-1zM226,143h1v1h-1zM204,-37h1v1h-1zM-5,143h1v1h-1zM-27,-37h1v1h-1zM290,110h1v1h-1zM268,-70h1v1h-1z"/>
+  </g>
+  <g class="sf2">
+    <path fill="#B8E4FF" fill-opacity="0.55" d="M67,23h1v1h-1zM83,-157h1v1h-1zM114,40h1v1h-1zM130,-140h1v1h-1zM55,163h1v1h-1zM71,-17h1v1h-1zM128,80h1v1h-1zM144,-100h1v1h-1zM276,17h1v1h-1zM292,-163h1v1h-1zM191,35h1v1h-1zM207,-145h1v1h-1zM74,4h1v1h-1zM90,-176h1v1h-1zM337,84h1v1h-1zM353,-96h1v1h-1zM15,76h1v1h-1zM31,-104h1v1h-1zM198,27h1v1h-1zM214,-153h1v1h-1zM139,30h1v1h-1zM155,-150h1v1h-1zM182,140h1v1h-1zM198,-40h1v1h-1zM321,45h1v1h-1zM337,-135h1v1h-1zM82,50h1v1h-1zM98,-130h1v1h-1zM300,176h1v1h-1zM316,-4h1v1h-1zM90,176h1v1h-1zM106,-4h1v1h-1zM328,101h1v1h-1zM344,-79h1v1h-1zM220,114h1v1h-1zM236,-66h1v1h-1z"/>
+  </g>
+  <g class="sf3">
+    <path fill="#B8E4FF" fill-opacity="0.59" d="M198,5h1v1h-1zM164,-175h1v1h-1zM33,163h1v1h-1zM-1,-17h1v1h-1zM172,107h1v1h-1zM138,-73h1v1h-1zM-40,2h1v1h-1zM-74,-178h1v1h-1zM14,177h1v1h-1zM-20,-3h1v1h-1zM113,168h1v1h-1zM79,-12h1v1h-1zM267,153h1v1h-1zM233,-27h1v1h-1zM207,132h1v1h-1zM173,-48h1v1h-1zM1,145h1v1h-1zM-33,-35h1v1h-1zM196,23h1v1h-1zM162,-157h1v1h-1zM99,127h1v1h-1zM65,-53h1v1h-1zM98,113h1v1h-1zM64,-67h1v1h-1zM47,41h1v1h-1zM13,-139h1v1h-1zM104,112h1v1h-1zM70,-68h1v1h-1zM139,86h1v1h-1zM105,-94h1v1h-1zM297,73h1v1h-1zM263,-107h1v1h-1zM26,144h1v1h-1zM-8,-36h1v1h-1zM-9,109h1v1h-1zM-43,-71h1v1h-1zM252,38h1v1h-1zM218,-142h1v1h-1z"/>
   </g>
 
   <!-- Foreground snow-dusted sapphire blocks -->
@@ -248,13 +303,25 @@
     <rect x="0" y="128" width="320" height="6" fill="#0B1526" fill-opacity="0.88"/>
     <rect x="0" y="134" width="320" height="6" fill="#0B1526" fill-opacity="0.96"/>
     <rect x="0" y="140" width="320" height="40" fill="#0B1526"/>
-  </g>
+    </g>
 
-  <!-- Mid & near parallax falling pixel snow -->
-  <g class="snow-mid">
-    <path fill="#E8F8FF" fill-opacity="0.82" d="M280,39h1v1h-1zM280,-141h1v1h-1zM281,88h1v1h-1zM281,-92h1v1h-1zM163,79h1v1h-1zM163,-101h1v1h-1zM94,169h1v1h-1zM94,-11h1v1h-1zM179,171h1v1h-1zM179,-9h1v1h-1zM242,97h1v1h-1zM242,-83h1v1h-1zM35,143h1v1h-1zM35,-37h1v1h-1zM248,139h1v1h-1zM248,-41h1v1h-1zM260,40h1v1h-1zM260,-140h1v1h-1zM257,132h1v1h-1zM257,-48h1v1h-1zM25,83h1v1h-1zM25,-97h1v1h-1zM162,135h1v1h-1zM162,-45h1v1h-1zM269,21h1v1h-1zM269,-159h1v1h-1zM244,17h1v1h-1zM244,-163h1v1h-1zM208,23h1v1h-1zM208,-157h1v1h-1zM278,61h1v1h-1zM278,-119h1v1h-1zM153,136h1v1h-1zM153,-44h1v1h-1zM225,13h1v1h-1zM225,-167h1v1h-1zM278,95h1v1h-1zM278,-85h1v1h-1zM12,176h1v1h-1zM12,-4h1v1h-1zM242,13h1v1h-1zM242,-167h1v1h-1zM39,108h1v1h-1zM39,-72h1v1h-1zM145,92h1v1h-1zM145,-88h1v1h-1zM223,137h1v1h-1zM223,-43h1v1h-1zM6,155h1v1h-1zM6,-25h1v1h-1zM75,152h1v1h-1zM75,-28h1v1h-1zM24,34h1v1h-1zM24,-146h1v1h-1zM176,116h1v1h-1zM176,-64h1v1h-1zM47,123h1v1h-1zM47,-57h1v1h-1zM35,75h1v1h-1zM35,-105h1v1h-1zM219,118h1v1h-1zM219,-62h1v1h-1zM112,88h1v1h-1zM112,-92h1v1h-1zM121,43h1v1h-1zM121,-137h1v1h-1zM302,69h1v1h-1zM302,-111h1v1h-1zM219,112h1v1h-1zM219,-68h1v1h-1zM230,84h1v1h-1zM230,-96h1v1h-1zM70,107h1v1h-1zM70,-73h1v1h-1zM264,50h1v1h-1zM264,-130h1v1h-1z"/>
+  <!-- Mid & near parallax snow streams -->
+  <g class="sm1">
+    <path fill="#E8F8FF" fill-opacity="0.75" d="M-42,101h1v1h-1zM-84,-79h1v1h-1zM256,75h1v1h-1zM214,-105h1v1h-1zM122,165h1v1h-1zM80,-15h1v1h-1zM333,72h1v1h-1zM291,-108h1v1h-1zM51,50h1v1h-1zM9,-130h1v1h-1zM56,178h1v1h-1zM14,-2h1v1h-1zM155,52h1v1h-1zM113,-128h1v1h-1zM-22,99h1v1h-1zM-64,-81h1v1h-1zM126,128h1v1h-1zM84,-52h1v1h-1zM112,93h1v1h-1zM70,-87h1v1h-1zM247,139h1v1h-1zM205,-41h1v1h-1zM-20,81h1v1h-1zM-62,-99h1v1h-1zM209,72h1v1h-1zM167,-108h1v1h-1zM334,25h1v1h-1zM292,-155h1v1h-1zM39,61h1v1h-1zM-3,-119h1v1h-1z"/>
   </g>
-  <g class="snow-near">
-    <path fill="#FFFFFF" fill-opacity="0.90" d="M21,172h2v2h-2zM21,-8h2v2h-2zM42,74h2v2h-2zM42,-106h2v2h-2zM228,47h2v2h-2zM228,-133h2v2h-2zM287,49h2v2h-2zM287,-131h2v2h-2zM97,102h2v2h-2zM97,-78h2v2h-2zM202,20h2v2h-2zM202,-160h2v2h-2zM296,63h2v2h-2zM296,-117h2v2h-2zM129,119h2v2h-2zM129,-61h2v2h-2zM187,28h2v2h-2zM187,-152h2v2h-2zM46,95h2v2h-2zM46,-85h2v2h-2zM252,76h2v2h-2zM252,-104h2v2h-2zM151,15h2v2h-2zM151,-165h2v2h-2zM137,19h2v2h-2zM137,-161h2v2h-2zM201,120h2v2h-2zM201,-60h2v2h-2zM93,165h2v2h-2zM93,-15h2v2h-2zM275,132h2v2h-2zM275,-48h2v2h-2zM202,55h2v2h-2zM202,-125h2v2h-2zM71,88h2v2h-2zM71,-92h2v2h-2zM110,108h2v2h-2zM110,-72h2v2h-2zM283,111h2v2h-2zM283,-69h2v2h-2zM168,61h2v2h-2zM168,-119h2v2h-2zM77,9h2v2h-2zM77,-171h2v2h-2z"/>
+  <g class="sm2">
+    <path fill="#E8F8FF" fill-opacity="0.82" d="M-27,170h1v1h-1zM-39,-10h1v1h-1zM-1,169h1v1h-1zM-13,-11h1v1h-1zM116,84h1v1h-1zM104,-96h1v1h-1zM-20,44h1v1h-1zM-32,-136h1v1h-1zM106,10h1v1h-1zM94,-170h1v1h-1zM255,78h1v1h-1zM243,-102h1v1h-1zM306,164h1v1h-1zM294,-16h1v1h-1zM303,64h1v1h-1zM291,-116h1v1h-1zM181,60h1v1h-1zM169,-120h1v1h-1zM139,56h1v1h-1zM127,-124h1v1h-1zM61,33h1v1h-1zM49,-147h1v1h-1zM259,13h1v1h-1zM247,-167h1v1h-1zM263,111h1v1h-1zM251,-69h1v1h-1zM317,105h1v1h-1zM305,-75h1v1h-1z"/>
+  </g>
+  <g class="sm3">
+    <path fill="#E8F8FF" fill-opacity="0.89" d="M81,128h1v1h-1zM105,-52h1v1h-1zM270,108h1v1h-1zM294,-72h1v1h-1zM46,63h1v1h-1zM70,-117h1v1h-1zM137,171h1v1h-1zM161,-9h1v1h-1zM65,120h1v1h-1zM89,-60h1v1h-1zM19,155h1v1h-1zM43,-25h1v1h-1zM45,2h1v1h-1zM69,-178h1v1h-1zM46,136h1v1h-1zM70,-44h1v1h-1zM277,170h1v1h-1zM301,-10h1v1h-1zM336,7h1v1h-1zM360,-173h1v1h-1zM74,117h1v1h-1zM98,-63h1v1h-1zM305,107h1v1h-1zM329,-73h1v1h-1zM265,99h1v1h-1zM289,-81h1v1h-1zM11,3h1v1h-1zM35,-177h1v1h-1z"/>
+  </g>
+  <g class="sn1">
+    <path fill="#FFFFFF" fill-opacity="0.83" d="M172,39h2v2h-2zM116,-141h2v2h-2zM234,94h2v2h-2zM178,-86h2v2h-2zM214,159h2v2h-2zM158,-21h2v2h-2zM274,6h2v2h-2zM218,-174h2v2h-2zM287,105h2v2h-2zM231,-75h2v2h-2zM-31,24h2v2h-2zM-87,-156h2v2h-2zM324,119h2v2h-2zM268,-61h2v2h-2zM154,50h2v2h-2zM98,-130h2v2h-2zM159,162h2v2h-2zM103,-18h2v2h-2z"/>
+  </g>
+  <g class="sn2">
+    <path fill="#FFFFFF" fill-opacity="0.9" d="M158,141h2v2h-2zM134,-39h2v2h-2zM48,11h2v2h-2zM24,-169h2v2h-2zM109,134h2v2h-2zM85,-46h2v2h-2zM326,97h2v2h-2zM302,-83h2v2h-2zM118,122h2v2h-2zM94,-58h2v2h-2zM206,143h2v2h-2zM182,-37h2v2h-2zM119,89h2v2h-2zM95,-91h2v2h-2zM271,16h2v2h-2zM247,-164h2v2h-2z"/>
+  </g>
+  <g class="sn3">
+    <path fill="#FFFFFF" fill-opacity="0.97" d="M222,114h2v2h-2zM240,-66h2v2h-2zM137,71h2v2h-2zM155,-109h2v2h-2zM73,92h2v2h-2zM91,-88h2v2h-2zM84,91h2v2h-2zM102,-89h2v2h-2zM85,16h2v2h-2zM103,-164h2v2h-2zM32,135h2v2h-2zM50,-45h2v2h-2zM230,108h2v2h-2zM248,-72h2v2h-2z"/>
   </g>
 </svg>

@@ -1,20 +1,72 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" shape-rendering="crispEdges">
   <style>
-    @keyframes snowDriftFar {
+    @keyframes sf1Move {
       0%   { transform: translate(0px, 0px); }
-      50%  { transform: translate(5px, 90px); }
-      100% { transform: translate(0px, 180px); }
+      28%  { transform: translate(9px, 49px); }
+      62%  { transform: translate(11px, 114px); }
+      100% { transform: translate(22px, 180px); }
     }
-    @keyframes snowDriftMid {
+    @keyframes sf2Move {
       0%   { transform: translate(0px, 0px); }
-      50%  { transform: translate(-5px, 90px); }
-      100% { transform: translate(0px, 180px); }
+      33%  { transform: translate(-9px, 58px); }
+      68%  { transform: translate(-5px, 125px); }
+      100% { transform: translate(-16px, 180px); }
     }
-    @keyframes snowDriftNear {
+    @keyframes sf3Move {
       0%   { transform: translate(0px, 0px); }
-      50%  { transform: translate(7px, 90px); }
-      100% { transform: translate(0px, 180px); }
+      40%  { transform: translate(18px, 68px); }
+      72%  { transform: translate(22px, 132px); }
+      100% { transform: translate(34px, 180px); }
     }
+    @keyframes sm1Move {
+      0%   { transform: translate(0px, 0px); }
+      25%  { transform: translate(15px, 43px); }
+      55%  { transform: translate(19px, 102px); }
+      80%  { transform: translate(36px, 144px); }
+      100% { transform: translate(42px, 180px); }
+    }
+    @keyframes sm2Move {
+      0%   { transform: translate(0px, 0px); }
+      24%  { transform: translate(-6px, 44px); }
+      54%  { transform: translate(8px, 96px); }
+      78%  { transform: translate(2px, 142px); }
+      100% { transform: translate(12px, 180px); }
+    }
+    @keyframes sm3Move {
+      0%   { transform: translate(0px, 0px); }
+      30%  { transform: translate(-4px, 52px); }
+      64%  { transform: translate(-20px, 118px); }
+      100% { transform: translate(-24px, 180px); }
+    }
+    @keyframes sn1Move {
+      0%   { transform: translate(0px, 0px); }
+      26%  { transform: translate(18px, 45px); }
+      58%  { transform: translate(30px, 106px); }
+      82%  { transform: translate(48px, 148px); }
+      100% { transform: translate(56px, 180px); }
+    }
+    @keyframes sn2Move {
+      0%   { transform: translate(0px, 0px); }
+      22%  { transform: translate(-5px, 39px); }
+      50%  { transform: translate(16px, 92px); }
+      76%  { transform: translate(12px, 138px); }
+      100% { transform: translate(24px, 180px); }
+    }
+    @keyframes sn3Move {
+      0%   { transform: translate(0px, 0px); }
+      30%  { transform: translate(-11px, 52px); }
+      65%  { transform: translate(-4px, 120px); }
+      100% { transform: translate(-18px, 180px); }
+    }
+    .sf1 { animation: sf1Move 22.14s linear -3.97s infinite; }
+    .sf2 { animation: sf2Move 29.06s linear -14.59s infinite; }
+    .sf3 { animation: sf3Move 34.69s linear -25.34s infinite; }
+    .sm1 { animation: sm1Move 13.95s linear -2.94s infinite; }
+    .sm2 { animation: sm2Move 17.54s linear -10.11s infinite; }
+    .sm3 { animation: sm3Move 20.86s linear -16.13s infinite; }
+    .sn1 { animation: sn1Move 8.58s linear -1.79s infinite; }
+    .sn2 { animation: sn2Move 11.39s linear -6.53s infinite; }
+    .sn3 { animation: sn3Move 14.46s linear -11.01s infinite; }
     @keyframes starSlowA {
       0%, 100% { opacity: 0.9; }
       50%      { opacity: 0.3; }
@@ -35,9 +87,6 @@
       0%, 100% { opacity: 0.65; }
       50%      { opacity: 1; }
     }
-    .snow-far       { animation: snowDriftFar 23s linear infinite; }
-    .snow-mid       { animation: snowDriftMid 15.5s linear infinite; }
-    .snow-near      { animation: snowDriftNear 11.5s linear infinite; }
     .stars-a        { animation: starSlowA 5.5s ease-in-out infinite; }
     .stars-b        { animation: starSlowB 7.0s ease-in-out infinite; }
     .neon-a         { animation: neonSoft 5.0s ease-in-out infinite; }
@@ -45,7 +94,7 @@
     .beacon         { animation: beaconSoft 2.8s steps(2) infinite; }
     .horizon-breath { animation: glowSlow 9s ease-in-out infinite; }
     @media (prefers-reduced-motion: reduce) {
-      .snow-far, .snow-mid, .snow-near,
+      .sf1, .sf2, .sf3, .sm1, .sm2, .sm3, .sn1, .sn2, .sn3,
       .stars-a, .stars-b, .neon-a, .neon-b, .beacon, .horizon-breath {
         animation: none !important;
       }
@@ -76,8 +125,14 @@
     <path fill="#7FA9D9" fill-opacity="0.65" d="M307,44h1v1h-1zM129,113h1v1h-1zM151,39h1v1h-1zM196,64h1v1h-1zM162,118h1v1h-1zM207,111h1v1h-1zM42,51h1v1h-1zM161,89h1v1h-1zM260,108h1v1h-1zM94,54h1v1h-1zM229,44h1v1h-1zM151,6h1v1h-1zM136,88h1v1h-1zM247,80h1v1h-1zM92,96h1v1h-1z"/>
     <path fill="#CBEBFF" fill-opacity="0.65" d="M69,15h1v1h-1zM253,113h1v1h-1zM27,55h1v1h-1zM197,118h1v1h-1zM199,4h1v1h-1zM219,64h1v1h-1zM168,103h1v1h-1z"/>
   </g>
-  <g class="snow-far">
-    <path fill="#7CB8E8" fill-opacity="0.42" d="M30,50h1v1h-1zM30,-130h1v1h-1zM46,142h1v1h-1zM46,-38h1v1h-1zM193,41h1v1h-1zM193,-139h1v1h-1zM208,95h1v1h-1zM208,-85h1v1h-1zM288,166h1v1h-1zM288,-14h1v1h-1zM205,146h1v1h-1zM205,-34h1v1h-1zM101,155h1v1h-1zM101,-25h1v1h-1zM25,7h1v1h-1zM25,-173h1v1h-1zM252,179h1v1h-1zM252,-1h1v1h-1zM313,48h1v1h-1zM313,-132h1v1h-1zM257,156h1v1h-1zM257,-24h1v1h-1zM76,4h1v1h-1zM76,-176h1v1h-1zM288,25h1v1h-1zM288,-155h1v1h-1zM208,175h1v1h-1zM208,-5h1v1h-1zM66,25h1v1h-1zM66,-155h1v1h-1zM129,111h1v1h-1zM129,-69h1v1h-1zM303,19h1v1h-1zM303,-161h1v1h-1zM278,142h1v1h-1zM278,-38h1v1h-1zM200,22h1v1h-1zM200,-158h1v1h-1zM156,89h1v1h-1zM156,-91h1v1h-1zM85,102h1v1h-1zM85,-78h1v1h-1zM18,38h1v1h-1zM18,-142h1v1h-1zM48,155h1v1h-1zM48,-25h1v1h-1zM108,1h1v1h-1zM108,-179h1v1h-1zM221,148h1v1h-1zM221,-32h1v1h-1zM172,51h1v1h-1zM172,-129h1v1h-1zM70,137h1v1h-1zM70,-43h1v1h-1zM227,55h1v1h-1zM227,-125h1v1h-1zM293,9h1v1h-1zM293,-171h1v1h-1zM30,94h1v1h-1zM30,-86h1v1h-1zM222,46h1v1h-1zM222,-134h1v1h-1zM58,176h1v1h-1zM58,-4h1v1h-1zM180,135h1v1h-1zM180,-45h1v1h-1zM111,10h1v1h-1zM111,-170h1v1h-1zM314,22h1v1h-1zM314,-158h1v1h-1zM119,132h1v1h-1zM119,-48h1v1h-1zM302,92h1v1h-1zM302,-88h1v1h-1zM240,5h1v1h-1zM240,-175h1v1h-1zM231,14h1v1h-1zM231,-166h1v1h-1zM65,37h1v1h-1zM65,-143h1v1h-1zM62,121h1v1h-1zM62,-59h1v1h-1zM135,66h1v1h-1zM135,-114h1v1h-1z"/>
+  <g class="sf1">
+    <path fill="#7CB8E8" fill-opacity="0.39" d="M-8,50h1v1h-1zM-30,-130h1v1h-1zM8,142h1v1h-1zM-14,-38h1v1h-1zM155,41h1v1h-1zM133,-139h1v1h-1zM170,95h1v1h-1zM148,-85h1v1h-1zM250,166h1v1h-1zM228,-14h1v1h-1zM167,146h1v1h-1zM145,-34h1v1h-1zM63,155h1v1h-1zM41,-25h1v1h-1zM-13,7h1v1h-1zM-35,-173h1v1h-1zM324,126h1v1h-1zM302,-54h1v1h-1zM328,179h1v1h-1zM306,-1h1v1h-1zM297,156h1v1h-1zM275,-24h1v1h-1zM58,128h1v1h-1zM36,-52h1v1h-1zM275,38h1v1h-1zM253,-142h1v1h-1zM-29,144h1v1h-1zM-51,-36h1v1h-1zM13,162h1v1h-1zM-9,-18h1v1h-1z"/>
+  </g>
+  <g class="sf2">
+    <path fill="#7CB8E8" fill-opacity="0.42" d="M41,18h1v1h-1zM57,-162h1v1h-1zM114,38h1v1h-1zM130,-142h1v1h-1zM47,95h1v1h-1zM63,-85h1v1h-1zM234,12h1v1h-1zM250,-168h1v1h-1zM218,119h1v1h-1zM234,-61h1v1h-1zM60,10h1v1h-1zM76,-170h1v1h-1zM5,155h1v1h-1zM21,-25h1v1h-1zM131,68h1v1h-1zM147,-112h1v1h-1zM30,142h1v1h-1zM46,-38h1v1h-1zM20,105h1v1h-1zM36,-75h1v1h-1zM307,165h1v1h-1zM323,-15h1v1h-1zM242,169h1v1h-1zM258,-11h1v1h-1zM238,90h1v1h-1zM254,-90h1v1h-1zM184,120h1v1h-1zM200,-60h1v1h-1zM146,17h1v1h-1zM162,-163h1v1h-1z"/>
+  </g>
+  <g class="sf3">
+    <path fill="#7CB8E8" fill-opacity="0.45" d="M173,9h1v1h-1zM139,-171h1v1h-1zM61,11h1v1h-1zM27,-169h1v1h-1zM213,75h1v1h-1zM179,-105h1v1h-1zM311,138h1v1h-1zM277,-42h1v1h-1zM247,42h1v1h-1zM213,-138h1v1h-1zM110,81h1v1h-1zM76,-99h1v1h-1zM7,13h1v1h-1zM-27,-167h1v1h-1zM205,34h1v1h-1zM171,-146h1v1h-1zM299,45h1v1h-1zM265,-135h1v1h-1zM193,67h1v1h-1zM159,-113h1v1h-1zM138,54h1v1h-1zM104,-126h1v1h-1zM247,8h1v1h-1zM213,-172h1v1h-1zM161,87h1v1h-1zM127,-93h1v1h-1zM79,177h1v1h-1zM45,-3h1v1h-1zM262,179h1v1h-1zM228,-1h1v1h-1zM68,64h1v1h-1zM34,-116h1v1h-1z"/>
   </g>
   <g>
     <path fill="#091324" d="M0,102h16v78h-16zM14,118h16v62h-16zM28,134h14v46h-14zM278,132h14v48h-14z"/>
@@ -121,10 +176,22 @@
     <path fill="#7CE8FF" fill-opacity="0.20" d="M218,146h14v3h-14z"/>
     <path fill="#7CE8FF" fill-opacity="0.82" d="M219,147h12v1h-12z"/>
   </g>
-  <g class="snow-mid">
-    <path fill="#CBEBFF" fill-opacity="0.62" d="M187,33h1v1h-1zM187,-147h1v1h-1zM308,132h1v1h-1zM308,-48h1v1h-1zM212,107h1v1h-1zM212,-73h1v1h-1zM82,49h1v1h-1zM82,-131h1v1h-1zM146,172h1v1h-1zM146,-8h1v1h-1zM86,64h1v1h-1zM86,-116h1v1h-1zM318,137h1v1h-1zM318,-43h1v1h-1zM235,76h1v1h-1zM235,-104h1v1h-1zM255,19h1v1h-1zM255,-161h1v1h-1zM133,175h1v1h-1zM133,-5h1v1h-1zM59,72h1v1h-1zM59,-108h1v1h-1zM294,178h1v1h-1zM294,-2h1v1h-1zM101,27h1v1h-1zM101,-153h1v1h-1zM61,15h1v1h-1zM61,-165h1v1h-1zM18,158h1v1h-1zM18,-22h1v1h-1zM267,75h1v1h-1zM267,-105h1v1h-1zM121,52h1v1h-1zM121,-128h1v1h-1zM296,131h1v1h-1zM296,-49h1v1h-1zM213,125h1v1h-1zM213,-55h1v1h-1zM18,147h1v1h-1zM18,-33h1v1h-1zM191,129h1v1h-1zM191,-51h1v1h-1zM91,138h1v1h-1zM91,-42h1v1h-1zM236,1h1v1h-1zM236,-179h1v1h-1zM49,136h1v1h-1zM49,-44h1v1h-1zM79,29h1v1h-1zM79,-151h1v1h-1zM259,156h1v1h-1zM259,-24h1v1h-1zM16,170h1v1h-1zM16,-10h1v1h-1zM61,75h1v1h-1zM61,-105h1v1h-1z"/>
+  <g class="sm1">
+    <path fill="#CBEBFF" fill-opacity="0.57" d="M86,18h1v1h-1zM44,-162h1v1h-1zM72,134h1v1h-1zM30,-46h1v1h-1zM-42,110h1v1h-1zM-84,-70h1v1h-1zM-24,144h1v1h-1zM-66,-36h1v1h-1zM112,42h1v1h-1zM70,-138h1v1h-1zM133,131h1v1h-1zM91,-49h1v1h-1zM-8,172h1v1h-1zM-50,-8h1v1h-1zM-22,34h1v1h-1zM-64,-146h1v1h-1zM-35,176h1v1h-1zM-77,-4h1v1h-1zM45,6h1v1h-1zM3,-174h1v1h-1zM135,51h1v1h-1zM93,-129h1v1h-1z"/>
   </g>
-  <g class="snow-near">
-    <path fill="#EAF6FF" fill-opacity="0.52" d="M104,92h2v2h-2zM104,-88h2v2h-2zM95,177h2v2h-2zM95,-3h2v2h-2zM132,88h2v2h-2zM132,-92h2v2h-2zM247,143h2v2h-2zM247,-37h2v2h-2zM213,147h2v2h-2zM213,-33h2v2h-2zM157,52h2v2h-2zM157,-128h2v2h-2zM254,141h2v2h-2zM254,-39h2v2h-2zM138,34h2v2h-2zM138,-146h2v2h-2zM283,55h2v2h-2zM283,-125h2v2h-2zM205,57h2v2h-2zM205,-123h2v2h-2zM244,49h2v2h-2zM244,-131h2v2h-2zM261,46h2v2h-2zM261,-134h2v2h-2zM60,70h2v2h-2zM60,-110h2v2h-2zM121,123h2v2h-2zM121,-57h2v2h-2zM13,55h2v2h-2zM13,-125h2v2h-2zM299,86h2v2h-2zM299,-94h2v2h-2z"/>
+  <g class="sm2">
+    <path fill="#CBEBFF" fill-opacity="0.62" d="M264,58h1v1h-1zM252,-122h1v1h-1zM158,87h1v1h-1zM146,-93h1v1h-1zM227,87h1v1h-1zM215,-93h1v1h-1zM111,124h1v1h-1zM99,-56h1v1h-1zM-3,23h1v1h-1zM-15,-157h1v1h-1zM303,178h1v1h-1zM291,-2h1v1h-1zM54,36h1v1h-1zM42,-144h1v1h-1zM280,106h1v1h-1zM268,-74h1v1h-1zM270,123h1v1h-1zM258,-57h1v1h-1zM129,5h1v1h-1zM117,-175h1v1h-1z"/>
+  </g>
+  <g class="sm3">
+    <path fill="#CBEBFF" fill-opacity="0.67" d="M118,68h1v1h-1zM142,-112h1v1h-1zM318,16h1v1h-1zM342,-164h1v1h-1zM328,25h1v1h-1zM352,-155h1v1h-1zM249,111h1v1h-1zM273,-69h1v1h-1zM69,147h1v1h-1zM93,-33h1v1h-1zM310,42h1v1h-1zM334,-138h1v1h-1zM356,130h1v1h-1zM380,-50h1v1h-1zM37,118h1v1h-1zM61,-62h1v1h-1zM238,51h1v1h-1zM262,-129h1v1h-1zM264,67h1v1h-1zM288,-113h1v1h-1zM169,71h1v1h-1zM193,-109h1v1h-1z"/>
+  </g>
+  <g class="sn1">
+    <path fill="#EAF6FF" fill-opacity="0.48" d="M309,166h2v2h-2zM253,-14h2v2h-2zM152,131h2v2h-2zM96,-49h2v2h-2zM221,123h2v2h-2zM165,-57h2v2h-2zM28,80h2v2h-2zM-28,-100h2v2h-2zM297,153h2v2h-2zM241,-27h2v2h-2zM54,64h2v2h-2zM-2,-116h2v2h-2z"/>
+  </g>
+  <g class="sn2">
+    <path fill="#EAF6FF" fill-opacity="0.52" d="M6,38h2v2h-2zM-18,-142h2v2h-2zM127,111h2v2h-2zM103,-69h2v2h-2zM213,107h2v2h-2zM189,-73h2v2h-2zM17,42h2v2h-2zM-7,-138h2v2h-2zM31,15h2v2h-2zM7,-165h2v2h-2zM58,86h2v2h-2zM34,-94h2v2h-2z"/>
+  </g>
+  <g class="sn3">
+    <path fill="#EAF6FF" fill-opacity="0.56" d="M208,77h2v2h-2zM226,-103h2v2h-2zM307,107h2v2h-2zM325,-73h2v2h-2zM62,102h2v2h-2zM80,-78h2v2h-2zM56,178h2v2h-2zM74,-2h2v2h-2zM45,112h2v2h-2zM63,-68h2v2h-2zM237,119h2v2h-2zM255,-61h2v2h-2z"/>
   </g>
 </svg>

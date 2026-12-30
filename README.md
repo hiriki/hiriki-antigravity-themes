@@ -6,13 +6,13 @@ A curated collection of custom UI theme plugins for **Antigravity**.
 
 [![Pixel Skyline — Daylight & Starlight Preview](./pixel-skyline-theme/previews/hero-banner.png)](./pixel-skyline-theme)
 
-> Static pixel-exact snapshot above — the live Antigravity plugin renders pure CSS-animated SVG wallpapers (3-layer parallax snow, drifting clouds, twinkling stars, and glowing **ANTIGRAVITY** neon) with full `prefers-reduced-motion` support.
+> Static pixel-exact snapshot above — the live Antigravity plugin renders pure CSS-animated SVG wallpapers (3-depth / 9-stream parallax snow with varied speeds and curved wind trajectories, drifting clouds, twinkling stars, and glowing **ANTIGRAVITY** neon) with full `prefers-reduced-motion` support.
 
 ## Themes
 
 | Directory | Theme | Modes | Highlights |
 | :--- | :--- | :---: | :--- |
-| [`pixel-skyline-theme/`](./pixel-skyline-theme) | **Pixel Skyline** (*Daylight* & *Starlight*) | Light + Dark | 16-bit snowy city skyline, crystalline icy night with `ANTIGRAVITY` neon billboard, 3-layer parallax snow, 18-token Prism syntax highlighting, WCAG AA contrast |
+| [`pixel-skyline-theme/`](./pixel-skyline-theme) | **Pixel Skyline** (*Daylight* & *Starlight*) | Light + Dark | 16-bit snowy city skyline, crystalline icy night with `ANTIGRAVITY` neon billboard, 9-stream varied-trajectory parallax snow, 18-token Prism syntax highlighting, WCAG AA contrast |
 
 ## Installation
 
